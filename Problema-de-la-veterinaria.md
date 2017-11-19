@@ -4,7 +4,7 @@
 
 El ejercicio propuesto en clase fue realizar un programa que gestione la información de 10 millones de animales en una veterinaria.
 
-El programa debía contar con 5 opciones:
+El programa debe contar con 5 opciones:
 
 * Ingresar registro: Para registrar una nueva mascota en la veterinaria.
 
