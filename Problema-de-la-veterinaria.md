@@ -1,6 +1,6 @@
 ## Veterinaria
 
-![](http://www.comportavet.com/wp-content/uploads/2012/10/etologia-veterinaria-logo.png)
+![](http://tumejorpata.veterinariosweb.com/wp-content/uploads/2017/03/logo-veterinario.jpg)
 
 El ejercicio propuesto en clase fue realizar un programa que gestione la información de 10 millones de animales en una veterinaria.
 
