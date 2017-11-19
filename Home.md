@@ -1,6 +1,6 @@
 Programa realizado para la materia Sistemas Operativos sobre el problema de la veterinaria planteado en clase.
 
-#Integrantes: 
+### Integrantes: 
 
 Juan David García Niño   	Código: 28791144 	judgarciani@unal.edu.co
 
