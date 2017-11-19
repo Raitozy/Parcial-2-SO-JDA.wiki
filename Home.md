@@ -1,1 +1,1 @@
-ki
+Programa realizado para la materia Sistemas Operativos sobre el problema de la veterinaria planteado en clase
