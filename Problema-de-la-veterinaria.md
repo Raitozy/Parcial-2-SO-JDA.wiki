@@ -16,3 +16,5 @@ El programa debía contar con 5 opciones:
 
 * Salir: Sale del programa
 
+
+Imagen tomada de: http://tumejorpata.veterinariosweb.com/wp-content/uploads/2017/03/logo-veterinario.jpg
