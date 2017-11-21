@@ -2,10 +2,10 @@ Programa realizado para la materia Sistemas Operativos sobre el problema de la v
 ## Contenido:
 ### 1. [Problema de la veterinaria](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/Problema-de-la-veterinaria)
 ### 4. [Estructura del programa](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa)
-    ### 4.1 [Generador](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#41-generador)
-    ### 4.2 [Cliente](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#42-cliente) 
-    ### 4.3 [Server](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#43-server) 
-    ### 4.4 [Makefile](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#44-makefile) 
+### ***4.1 [Generador](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#41-generador)
+### 4.2 [Cliente](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#42-cliente) 
+### 4.3 [Server](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#43-server) 
+### 4.4 [Makefile](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#44-makefile) 
 
 ### Integrantes: 
 
