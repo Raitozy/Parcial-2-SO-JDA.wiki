@@ -1,6 +1,6 @@
 Programa realizado para la materia Sistemas Operativos sobre el problema de la veterinaria planteado en clase.
 ### Contenido:
-## 1. [Cliente](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/Cliente)
+## 1. [Problema de la veterinaria](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/Problema-de-la-veterinaria)
 
 ### Integrantes: 
 
