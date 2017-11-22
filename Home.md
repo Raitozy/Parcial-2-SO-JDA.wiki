@@ -11,7 +11,7 @@
 ### 6. [Cliente-Servidor](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/6.-Cliente-Servidor)
 ### &nbsp; &nbsp; &nbsp;&nbsp;6.1 [Comunicación](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/6.-Cliente-Servidor#61-comunicación) 
 ### &nbsp; &nbsp; &nbsp;&nbsp;6.2 [Secciones críticas](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/6.-Cliente-Servidor#62-secciones-críticas) 
-### &nbsp; &nbsp; &nbsp;&nbsp;6.3 [Diagramas de Comunicación](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/6.-Cliente-Servidor#61-diagramas-de-comunicación) 
+### &nbsp; &nbsp; &nbsp;&nbsp;6.3 [Diagramas de Comunicación](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/6.-Cliente-Servidor#63-diagramas-de-comunicación) 
 ### 7. [Manual de usuario](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/7.-Manual-de-usuario)
 
 ***
