@@ -1,6 +1,8 @@
 ## Contenido:
 ### 1. [Problema de la veterinaria](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/1-.-Problema-de-la-veterinaria)
 ### 2. [Requerimientos](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/2.-Requerimientos)
+### &nbsp; &nbsp; &nbsp;&nbsp;2.1 [Requerimientos de negocio](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/2.-Requerimientos#21-requerimientos-de-negocio) 
+### &nbsp; &nbsp; &nbsp;&nbsp;2.2 [Requerimientos de usuario](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/2.-Requerimientos#22-requerimientos-de-usuario) 
 ### 3. [Casos de Uso](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/3.-Casos-de-Uso)
 ### 4. [Estructura del programa](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa)
 ### &nbsp; &nbsp; &nbsp;&nbsp;4.1 [Generador](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/4.-Estructura-del-programa#41-generador)
