@@ -6,7 +6,7 @@
 ### 5. [Estructura del programa](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/5.-Estructura-del-programa)
 ### &nbsp; &nbsp; &nbsp;&nbsp;5.1 [Generador](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/5.-Estructura-del-programa#51-generador)
 ### &nbsp; &nbsp; &nbsp;&nbsp;5.2 [Cliente](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/5.-Estructura-del-programa#52-cliente) 
-### &nbsp; &nbsp; &nbsp;&nbsp;5.3 [Servidor](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/5.-Estructura-del-programa#53-server) 
+### &nbsp; &nbsp; &nbsp;&nbsp;5.3 [Servidor](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/5.-Estructura-del-programa#53-servidor) 
 ### &nbsp; &nbsp; &nbsp;&nbsp;5.4 [Makefile](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/5.-Estructura-del-programa#54-makefile) 
 ### 6. [Cliente-Servidor](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/6.-Cliente-Servidor)
 ### 7. [Manual de usuario](https://github.com/Raitozy/Parcial-2-SO-JDA/wiki/7.-Manual-de-usuario)
